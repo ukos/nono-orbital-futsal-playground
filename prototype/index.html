@@ -27,6 +27,7 @@ h1{font:400 1px/1 Righteous,sans-serif}
 .lead{font-size:16px;font-weight:900;background:rgba(15,38,43,.88);border-radius:22px;padding:8px 18px;text-wrap:balance}
 .go{background:var(--verm);color:#fff8e6;font-weight:900;font-size:20px;min-height:60px;min-width:240px;border-radius:34px 28px 36px 26px;box-shadow:0 6px 0 #7d2413}
 .go.alt{background:var(--teal);box-shadow:0 5px 0 #0b3a3c;font-size:16px;min-height:50px}
+#home{position:absolute;left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));display:flex;align-items:center;min-height:46px;padding:0 20px;border-radius:24px 28px 22px 30px;background:var(--teal);color:#fff8e6;font-weight:900;font-size:15px;text-decoration:none;box-shadow:0 4px 0 #0b3a3c}#home:active{transform:translateY(3px);box-shadow:0 1px 0 #0b3a3c}
 .go:active{transform:translateY(4px);box-shadow:0 2px 0 #7d2413}
 #card{justify-content:center;background:rgba(10,38,42,.74)}
 .paper{background:var(--cream);color:var(--ink);border-radius:34px 28px 36px 26px;width:min(100%,400px);padding:22px 20px;display:grid;gap:12px}
@@ -49,7 +50,7 @@ h1{font:400 1px/1 Righteous,sans-serif}
 <button id="pause" aria-label="一時停止"><svg viewBox="0 0 20 20"><path d="M6 3v14M14 3v14" stroke="#f6e9cb" stroke-width="4" stroke-linecap="round"/></svg></button>
 <div id="tip" role="status"></div><button id="skip">練習をとばす</button>
 <div class="sheet show" id="title"><h1 id="logo"><img src="../logo.jpg" alt="ORBITAL FUTSAL ’66"></h1><p class="lead">攻めでは、嘘をつけ。守りでは、目を見ろ。</p>
-<button class="go" id="start">はじめる</button><button class="go alt" id="direct">練習なしで試合へ</button></div>
+<button class="go" id="start">はじめる</button><button class="go alt" id="direct">練習なしで試合へ</button><a id="home" href="../">← 本番版へ</a></div>
 <div class="sheet" id="card"><div class="paper" id="paper"></div><button class="go" id="next">次へ</button><button class="go alt" id="other">記憶を消して再戦</button></div>
 <script>
 // ===== フットサルの中身（描画なし） =====
