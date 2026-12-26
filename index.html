@@ -26,12 +26,13 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .sheet{position:absolute;inset:0;display:none;align-items:center;justify-content:center;gap:16px;text-align:center}
 .sheet.show{display:flex}
 #title{justify-content:flex-start}
-#logo{height:100%;width:52%;background:#f5f0e4;border-radius:0 46% 46% 0/0 50% 50% 0;box-shadow:8px 0 0 var(--must),16px 0 0 var(--verm);display:flex;align-items:center;justify-content:center;padding:14px 34px 14px 18px;font-size:1px}
+#logo{overflow:hidden;height:100%;width:52%;background:#f5f0e4;border-radius:0 46% 46% 0/0 50% 50% 0;box-shadow:8px 0 0 var(--must),16px 0 0 var(--verm);display:flex;align-items:center;justify-content:center;padding:14px 34px 14px 18px;font-size:1px}
 #logo img{max-width:100%;max-height:94%;mix-blend-mode:multiply;display:block;pointer-events:none}
 .menu{flex:1;display:grid;justify-items:center;gap:13px;padding:0 16px 0 22px}
 .lead{font-size:calc(16px*var(--u));font-weight:900;line-height:1.5;background:rgba(15,38,43,.9);border-radius:22px;padding:8px 18px}
 .go{background:var(--verm);color:#fff8e6;font-weight:900;font-size:20px;min-height:58px;min-width:220px;padding:0 22px;border-radius:34px 28px 36px 26px;box-shadow:0 6px 0 #7d2413}
 .go.alt{background:var(--teal);box-shadow:0 5px 0 #0b3a3c;font-size:16px;min-height:48px}
+a.go{display:flex;align-items:center;justify-content:center;text-decoration:none}
 .go:active{transform:translateY(4px);box-shadow:0 2px 0 #7d2413}
 #card{background:rgba(10,38,42,.72)}
 .paper{background:var(--cream);color:var(--ink);border-radius:34px 28px 36px 26px;padding:18px 22px;display:flex;gap:24px;align-items:center;max-width:66%}
@@ -57,7 +58,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 <button id="pause" aria-label="一時停止"><svg viewBox="0 0 20 20"><path d="M6 3v14M14 3v14" stroke="#f6e9cb" stroke-width="4" stroke-linecap="round"/></svg></button>
 <div id="tip" role="status"></div><button id="skip">練習をとばす</button>
 <div class="sheet show" id="title"><h1 id="logo"><img src="logo.jpg" alt="ORBITAL FUTSAL ’66"></h1><div class="menu"><p class="lead">攻めでは、嘘をつけ。<br>守りでは、目を見ろ。</p>
-<button class="go" id="start">はじめる</button></div></div>
+<button class="go" id="start">はじめる</button><a class="go alt" id="robot" href="prototype/">ロボット版で遊ぶ</a></div></div>
 <div class="sheet" id="pick"><div class="side"><h3>自分の国</h3><div class="nats" id="ownC"></div><canvas class="five" id="ownF"></canvas></div><div class="side"><h3>相手の国 <span id="rec"></span></h3><div class="nats" id="oppC"></div><canvas class="five" id="oppF"></canvas></div><div class="pbtn"><button class="go alt" id="back">もどる</button><button class="go alt" id="drill">練習</button><button class="go" id="go">試合へ</button></div></div>
 <div class="sheet" id="card"><div class="paper" id="paper"></div><div class="btns"><button class="go" id="next">次へ</button><button class="go alt" id="other">記憶を消して再戦</button></div></div></div>
 <script src="three.min.js"></script><script>
